@@ -1,0 +1,59 @@
+ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+} 
+body{
+      font-family: "Poppins", sans-serif;
+      margin:0;
+   
+}
+#main_manu li{
+    display: inline-block;
+    position: relative;
+}
+#main_manu li a{
+    text-decoration: none;
+    padding: 12px 10px;
+    display: block;
+    color: aliceblue;
+}
+#main_manu{
+     background: rgb(27, 20, 100);
+     
+}
+#main_manu ul li a:hover{
+    background:rgb(253, 167, 223) ;
+    color:black;
+}
+#main_manu ul ul{
+    position: absolute;
+    top:48px;
+    left: 0;
+    background: rgb(18, 203, 196);
+    
+}
+
+#main_manu ul ul li{
+    display: block;
+}
+#main_manu ul ul{
+    display:none;
+}
+#main_manu ul li:hover ul {
+    display: block;
+}
+#main_manu ul li:hover a{
+     background:rgb(253, 167, 223) ;
+}
+#main_manu ul li:hover li a{
+    background: none;
+}
+#main_manu ul ul li a:hover{
+    background: rgb(60, 99, 130);
+}
+
+
+
+    
+    
